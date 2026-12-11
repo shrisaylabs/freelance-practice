@@ -1,0 +1,41 @@
+{
+  "orders": [
+
+  {
+    "order_id": "ORD-101",
+    "customer": {
+      "name": "  arjun kapoor ",
+      "email": "  ARJUN.kapoor@GMAIL.com  "
+    },
+    "amount": 2500,
+    "status": "paid"
+  },
+  {
+    "order_id": "ORD-102",
+    "customer": {
+      "name": "neha sharma",
+      "email": " Neha_Sharma @YAHOO.co.in "
+    },
+    "amount": 1200,
+    "status": "pending"
+  },
+  {
+    "order_id": "ORD-103",
+    "customer": {
+      "name": " VIKRAM SINGH ",
+      "email": " VIKRAM.singh@OUTLOOK.COM "
+    },
+    "amount": 4800,
+    "status": "paid"
+  },
+  {
+    "order_id": "ORD-104",
+    "customer": {
+      "name": "kabir mehta",
+      "email": " KABIR_MEHTA@hotMAIL.com "
+    },
+    "amount": 3100,
+    "status": "paid"
+  }
+]
+}
